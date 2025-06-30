@@ -1,1 +1,3 @@
-Okay
+Okay.
+
+[Home](./Wiki)
