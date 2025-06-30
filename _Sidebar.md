@@ -1,3 +1,3 @@
 Okay.
 
-[Home](./Wiki)
+[Home](./Home)
